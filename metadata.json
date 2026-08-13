@@ -1,0 +1,6 @@
+{
+  "name": "Missão Herói",
+  "description": "Aplicativo gamificado de tarefas, mesada e educação financeira com o tutor IA Herói Guia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
